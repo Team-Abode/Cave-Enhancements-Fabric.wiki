@@ -7,4 +7,14 @@
 
 ## Items
 
+* [Goop]()
+* [Rose Quartz]()
+* [Amethyst Flute]()
+
 ## Blocks
+
+* [Goop Block]()
+* [Dripping Goop]()
+* [Goop Splat]()
+* [Goop Trap]()
+
