@@ -3,7 +3,7 @@
 ## Biomes
 
 * [Goop Caves](https://github.com/ExDrill/Cave-Enhancements/wiki/Goop-Caves)
-* [Rose Quartz Caves] ()
+* [Rose Quartz Caves]()
 
 ## Items
 
@@ -13,7 +13,7 @@
 
 ## Blocks
 
-* [Goop Block]()
+* [Goop Block](https://github.com/ExDrill/Cave-Enhancements/wiki/Goop-Block)
 * [Dripping Goop]()
 * [Goop Splat]()
 * [Goop Trap]()
